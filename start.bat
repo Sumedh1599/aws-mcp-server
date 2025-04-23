@@ -1,0 +1,6 @@
+@echo off
+echo Building TypeScript...
+call npm run build
+
+echo Starting AWS MCP Server...
+node build/index.js
